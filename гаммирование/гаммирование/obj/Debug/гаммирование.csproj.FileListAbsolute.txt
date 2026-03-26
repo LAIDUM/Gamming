@@ -1,0 +1,20 @@
+C:\Users\laidu\OneDrive\Рабочий стол\гаммирование\гаммирование\bin\Debug\гаммирование.exe.config
+C:\Users\laidu\OneDrive\Рабочий стол\гаммирование\гаммирование\bin\Debug\гаммирование.exe
+C:\Users\laidu\OneDrive\Рабочий стол\гаммирование\гаммирование\bin\Debug\гаммирование.pdb
+C:\Users\laidu\OneDrive\Рабочий стол\гаммирование\гаммирование\obj\Debug\гаммирование.csproj.AssemblyReference.cache
+C:\Users\laidu\OneDrive\Рабочий стол\гаммирование\гаммирование\obj\Debug\гаммирование.Form1.resources
+C:\Users\laidu\OneDrive\Рабочий стол\гаммирование\гаммирование\obj\Debug\гаммирование.Properties.Resources.resources
+C:\Users\laidu\OneDrive\Рабочий стол\гаммирование\гаммирование\obj\Debug\гаммирование.csproj.GenerateResource.cache
+C:\Users\laidu\OneDrive\Рабочий стол\гаммирование\гаммирование\obj\Debug\гаммирование.csproj.CoreCompileInputs.cache
+C:\Users\laidu\OneDrive\Рабочий стол\гаммирование\гаммирование\obj\Debug\гаммирование.exe
+C:\Users\laidu\OneDrive\Рабочий стол\гаммирование\гаммирование\obj\Debug\гаммирование.pdb
+C:\всячина\партфолио\гаммирование\гаммирование\bin\Debug\гаммирование.exe.config
+C:\всячина\партфолио\гаммирование\гаммирование\bin\Debug\гаммирование.exe
+C:\всячина\партфолио\гаммирование\гаммирование\bin\Debug\гаммирование.pdb
+C:\всячина\партфолио\гаммирование\гаммирование\obj\Debug\гаммирование.csproj.AssemblyReference.cache
+C:\всячина\партфолио\гаммирование\гаммирование\obj\Debug\гаммирование.Form1.resources
+C:\всячина\партфолио\гаммирование\гаммирование\obj\Debug\гаммирование.Properties.Resources.resources
+C:\всячина\партфолио\гаммирование\гаммирование\obj\Debug\гаммирование.csproj.GenerateResource.cache
+C:\всячина\партфолио\гаммирование\гаммирование\obj\Debug\гаммирование.csproj.CoreCompileInputs.cache
+C:\всячина\партфолио\гаммирование\гаммирование\obj\Debug\гаммирование.exe
+C:\всячина\партфолио\гаммирование\гаммирование\obj\Debug\гаммирование.pdb
